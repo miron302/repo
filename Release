@@ -3,16 +3,16 @@ Label: Miron302's Repository
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64 all
+Architectures: iphoneos-arm iphoneos-arm64 all iphoneos-arm64e
 Components: main
 Description: iOS jailbreak tweaks by Miron302
-Date: Sat, 28 Nov 2026 15:26:13 +0000
+Date: Sat, 28 Nov 2026 15:56:52 +0000
 MD5Sum:
- a0686d6a5ddf1d00307abd8514ec2331 5836 Packages
- 61b1492c0d96f25f7f839125870a17bf 1962 Packages.gz
+ 22896ab7a9e83990db5ac4f7359a21e6 9854 Packages
+ 47afc5e3825ae48eace13d775d19814f 3434 Packages.gz
 SHA1:
- 76edb854fe4bf7e0618801ba0031d1e13f9976fc 5836 Packages
- 61da36c6f0dc16efa633a789083b8f1b98dbfbba 1962 Packages.gz
+ 83e58348c1d093e8f3e955a82fa9cfb03fcb2df1 9854 Packages
+ 387345eb838319d6fac868230144b467a8e39fb5 3434 Packages.gz
 SHA256:
- 5f6875bdc8ac2912bb612870a245e2dc58c004b1cec7761c9e1c299c4faacab5 5836 Packages
- 0d65ef626a6bbd4f700351fe8734b1bc32c92b2766ff9384937593f396366640 1962 Packages.gz
+ 5bf3051332519f3b179f7b33d93f5810812c23cc389b41f81a674b118e7135ba 9854 Packages
+ 70eaa5a9b79a799a533b2e1b0b2abeaf047add1e6703a9ae863fedc4421c09a5 3434 Packages.gz

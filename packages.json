@@ -2,14 +2,57 @@
   "repository": {
     "name": "Miron302's Repository",
     "url": "https://miron302.github.io/repo/",
-    "generatedAt": "2026-11-28T15:26:13Z",
-    "packageCount": 5,
-    "packageFileCount": 10,
+    "generatedAt": "2026-11-28T15:56:52Z",
+    "packageCount": 12,
+    "packageFileCount": 17,
     "architectures": [
-      "iphoneos-arm64"
+      "iphoneos-arm64",
+      "iphoneos-arm64e"
     ]
   },
   "packages": [
+    {
+      "package": "com.blu-tek.26wave",
+      "name": "26Unlock",
+      "version": "1.0.0-215+debug",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "iOS 26-style center-out unlock wave for the iOS 16 lock screen",
+      "summary": "iOS 26-style center-out unlock wave for the iOS 16 lock screen",
+      "author": "blu_tek",
+      "maintainer": "blu_tek",
+      "depends": null,
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.blu-tek.26wave_1.0.0-215+debug_iphoneos-arm64.deb",
+      "size": 51368,
+      "installedSize": 580,
+      "sha256": "17b6ca49067d90300f83ff0029e2e69b9aaadec9df38624414dc14428c31939a"
+    },
+    {
+      "package": "com.ngkhoi.27anim",
+      "name": "27Anim",
+      "version": "1.0.0",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "Modern fluid iOS 27 style app opening and closing mesh animations.",
+      "summary": "Modern fluid iOS 27 style app opening and closing mesh animations.",
+      "author": "ngkhoi",
+      "maintainer": "ngkhoi",
+      "depends": "mobilesubstrate, preferenceloader",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.ngkhoi.27anim_1.0.0_iphoneos-arm64.deb",
+      "size": 97904,
+      "installedSize": 640,
+      "sha256": "f2ac6e5d832b59d586ad7972e2e0ffba7fabfa3fe3e68a4e83abda29c36edcdb"
+    },
     {
       "package": "com.miron302.blurify",
       "name": "Blurify",
@@ -17,7 +60,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Liquid Glass",
+      "section": "Tweaks",
       "description": "Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).",
       "summary": "Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).",
       "author": "Miron302",
@@ -32,13 +75,34 @@
       "sha256": "6d719e1764bc94a9d7e8d7b9b3493e7d6ee333f7092279579f0057bfd9607327"
     },
     {
+      "package": "com.pala.blursearch",
+      "name": "BlurSearch",
+      "version": "1.1.4-1+debug",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "iOS 26 Liquid Glass search bar for Settings (Metal shader, light/dark, merge animation)",
+      "summary": "iOS 26 Liquid Glass search bar for Settings (Metal shader, light/dark, merge animation)",
+      "author": "Pala",
+      "maintainer": "Pala",
+      "depends": "mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.pala.blursearch_1.1.4-1+debug_iphoneos-arm64.deb",
+      "size": 86026,
+      "installedSize": 500,
+      "sha256": "232481d19f686bf7dd578a8d9ad0b8a4adb29b51161f4d727b4c6fd7ee30d42e"
+    },
+    {
       "package": "com.miron302.dnfd",
       "name": "DNFD",
       "version": "0.1.0",
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Liquid Glass",
+      "section": "Tweaks",
       "description": "Do Not F***ing Disturb - Focus-aware incoming call handling.",
       "summary": "Do Not F***ing Disturb - Focus-aware incoming call handling.",
       "author": "miron302",
@@ -53,13 +117,34 @@
       "sha256": "21d5577e7df36b5f5e549cd3abb2a703d3add26c525294fed01a9d8cf0b37687"
     },
     {
+      "package": "com.seko.glassposterbuttons",
+      "name": "GlassPosterButtons",
+      "version": "1.0-1+debug",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "iOS 26 style glass Customise / + / Focus buttons in the lock screen switcher",
+      "summary": "iOS 26 style glass Customise / + / Focus buttons in the lock screen switcher",
+      "author": "seko",
+      "maintainer": "seko",
+      "depends": "mobilesubstrate",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.seko.glassposterbuttons_1.0-1+debug_iphoneos-arm64.deb",
+      "size": 19224,
+      "installedSize": 208,
+      "sha256": "743af0d08b920ca48f20926b682450bc0e8662b88745372ad3103f2f34afd82a"
+    },
+    {
       "package": "com.miron302.ipfinder",
       "name": "IP Finder",
       "version": "1.0.0",
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Liquid Glass",
+      "section": "Tweaks",
       "description": "Network discovery and authorized SSH password audit tool\nIP Finder scans IP hosts, inspects a single host, prints researched common\npasswords, and can test them against SSH on authorized devices. Includes a\nPerl CLI (/var/jb/usr/bin/ip-finder) and a simple GUI app.",
       "summary": "Network discovery and authorized SSH password audit tool",
       "author": "miron302",
@@ -74,13 +159,76 @@
       "sha256": "36368e4df10b3eea5423189e7c870a8acbfdccb3c71b61be332bb75c925a4472"
     },
     {
+      "package": "dylv.liquidass",
+      "name": "Liquid (Gl)ass",
+      "version": "0.1.2t+r2",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "next level diarrhea",
+      "summary": "next level diarrhea",
+      "author": "dylv",
+      "maintainer": "dylv",
+      "depends": "mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)",
+      "homepage": null,
+      "depiction": null,
+      "icon": "https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png",
+      "filename": "debs/dylv.liquidass_0.1.2t+r2_iphoneos-arm64.deb",
+      "size": 4203218,
+      "installedSize": 11112,
+      "sha256": "b7dd746d34eaa72e4536bacea540d61c993b6bb36731adfdbd47ec3c3a5c4b96"
+    },
+    {
+      "package": "iya.iapple.siri",
+      "name": "LiquidSiri",
+      "version": "1.1.3",
+      "architectures": [
+        "iphoneos-arm64e"
+      ],
+      "section": "Liquid Glass",
+      "description": "Customize Siri with NewSiri edge lighting or the SiriAI glass interface.",
+      "summary": "Customize Siri with NewSiri edge lighting or the SiriAI glass interface.",
+      "author": "Thijs mussig, Banana",
+      "maintainer": "Thijs mussig",
+      "depends": "mobilesubstrate, preferenceloader",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/iya.iapple.siri_1.1.3_iphoneos-arm64e.deb",
+      "size": 988128,
+      "installedSize": 2252,
+      "sha256": "08b944d4c768216748994fc3a0bf7625b5c93a36178bb192e9e80510860805cf"
+    },
+    {
+      "package": "com.seko.searchsplit",
+      "name": "SearchSplit (Liquid Glass add-on)",
+      "version": "1.0.0-1+debug",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Liquid Glass",
+      "description": "iOS 26 style detached Search circle for Liquid (Gl)ass tab bars",
+      "summary": "iOS 26 style detached Search circle for Liquid (Gl)ass tab bars",
+      "author": "seko(taojb)",
+      "maintainer": "seko(taojb)",
+      "depends": "mobilesubstrate, dylv.liquidass",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.seko.searchsplit_1.0.0-1+debug_iphoneos-arm64.deb",
+      "size": 13252,
+      "installedSize": 172,
+      "sha256": "5da4dc5e5877a1f208f3d5645c27639c61db5cdf871850186931f1daba830c57"
+    },
+    {
       "package": "com.miron302.standby16",
       "name": "StandBy16",
       "version": "1.0.3",
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Liquid Glass",
+      "section": "Tweaks",
       "description": "iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.",
       "summary": "iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.",
       "author": "miron302",
@@ -101,7 +249,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Liquid Glass",
+      "section": "Tweaks",
       "description": "Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.",
       "summary": "Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.",
       "author": "miron302",

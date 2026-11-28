@@ -43,7 +43,7 @@ To place a package in a separate group without modifying the `.deb` itself, add 
 com.miron302.example: Legacy Tweaks
 ```
 
-Currently applied overrides are used when the generated `Packages` index is rebuilt; `packages.json` picks them up automatically, so the landing page also shows the overridden section. The first matching line wins. Currently every package is assigned to the `Liquid Glass` section; see `sections.conf`.
+Currently applied overrides are used when the generated `Packages` index is rebuilt; `packages.json` picks them up automatically, so the landing page also shows the overridden section. The first matching line wins. The tweaks gathered in `~/Documents/liquidglass` are assigned to the `Liquid Glass` section; all other tweaks remain in `Tweaks`. See `sections.conf`.
 
 ### Naming
 

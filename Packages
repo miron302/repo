@@ -1,9 +1,24 @@
+Package: com.blu-tek.26wave
+Name: 26Unlock
+Description: iOS 26-style center-out unlock wave for the iOS 16 lock screen
+Author: blu_tek
+Maintainer: blu_tek
+Section: Liquid Glass
+Architecture: iphoneos-arm64
+Version: 1.0.0-215+debug
+Installed-Size: 580
+Filename: debs/com.blu-tek.26wave_1.0.0-215+debug_iphoneos-arm64.deb
+Size: 51368
+MD5sum: 084cbaa52ab0f4796994b7e084d6b5c9
+SHA1: 4bb1bf6a0454da052d3d86253b9a63b92867d16a
+SHA256: 17b6ca49067d90300f83ff0029e2e69b9aaadec9df38624414dc14428c31939a
+
 Package: com.miron302.blurify
 Name: Blurify
 Description: A tweak that lets you customise blur system-wide on iOS 16.
 Maintainer: Miron302
 Author: Miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.1-4+debug
@@ -19,7 +34,7 @@ Name: Blurify
 Description: A tweak that lets you customise blur system-wide on iOS 16.
 Maintainer: Miron302
 Author: Miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -35,7 +50,7 @@ Name: Blurify
 Description: Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).
 Maintainer: Miron302
 Author: Miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.1.0-1+debug
@@ -52,7 +67,7 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Description: Do Not F***ing Disturb - Focus-aware incoming call handling.
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 192
@@ -68,7 +83,7 @@ Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: firmware (>= 15.0), perl, openssh, coreutils
 Description: Network discovery and authorized SSH password audit tool
  IP Finder scans IP hosts, inspects a single host, prints researched common
@@ -85,7 +100,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -101,7 +116,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -117,7 +132,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.2
@@ -133,7 +148,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Liquid Glass
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.3
@@ -147,7 +162,7 @@ SHA256: 1bf844ea6a2bf486244d01a8e42d13e857e076d5de3db387b4486628e85714bf
 Package: com.miron302.xenhtmlreborn
 Name: Xen HTML Reborn (Native Engine)
 Description: Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.
-Section: Liquid Glass
+Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader, ellekit
 Priority: optional
 Author: miron302
@@ -160,4 +175,106 @@ Size: 1390968
 MD5sum: 7f2845cde1a689fd91091f2c04ea2769
 SHA1: 6429d2cfa9bc9b5b64bfc9ca2fd7406a440210d4
 SHA256: c72a108a76da02b8b2147f19b59ed66276a16381ae3439fa00914063a40a3d38
+
+Package: com.ngkhoi.27anim
+Name: 27Anim
+Depends: mobilesubstrate, preferenceloader
+Description: Modern fluid iOS 27 style app opening and closing mesh animations.
+Maintainer: ngkhoi
+Author: ngkhoi
+Section: Liquid Glass
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 640
+Filename: debs/com.ngkhoi.27anim_1.0.0_iphoneos-arm64.deb
+Size: 97904
+MD5sum: f28f3303c4f96ff5f7c33e49ca04ee4f
+SHA1: 33c5218024de961f262b3a0439c2d7cf7b949e44
+SHA256: f2ac6e5d832b59d586ad7972e2e0ffba7fabfa3fe3e68a4e83abda29c36edcdb
+
+Package: com.pala.blursearch
+Name: BlurSearch
+Description: iOS 26 Liquid Glass search bar for Settings (Metal shader, light/dark, merge animation)
+Maintainer: Pala
+Author: Pala
+Section: Liquid Glass
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Tag: purpose::extension
+Architecture: iphoneos-arm64
+Version: 1.1.4-1+debug
+Installed-Size: 500
+Filename: debs/com.pala.blursearch_1.1.4-1+debug_iphoneos-arm64.deb
+Size: 86026
+MD5sum: 8fb703d739cdc10b7805f4466cfa1017
+SHA1: 2b9da88f2dbbc6ad579c22f605b0a367be3751b4
+SHA256: 232481d19f686bf7dd578a8d9ad0b8a4adb29b51161f4d727b4c6fd7ee30d42e
+
+Package: com.seko.glassposterbuttons
+Name: GlassPosterButtons
+Description: iOS 26 style glass Customise / + / Focus buttons in the lock screen switcher
+Maintainer: seko
+Author: seko
+Section: Liquid Glass
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0-1+debug
+Installed-Size: 208
+Filename: debs/com.seko.glassposterbuttons_1.0-1+debug_iphoneos-arm64.deb
+Size: 19224
+MD5sum: 2aeb2a16db6d826695346c351aa7bcca
+SHA1: 6154a1bcede251395f9b745e207f77088ea4938b
+SHA256: 743af0d08b920ca48f20926b682450bc0e8662b88745372ad3103f2f34afd82a
+
+Package: com.seko.searchsplit
+Name: SearchSplit (Liquid Glass add-on)
+Description: iOS 26 style detached Search circle for Liquid (Gl)ass tab bars
+Maintainer: seko(taojb)
+Author: seko(taojb)
+Section: Liquid Glass
+Depends: mobilesubstrate, dylv.liquidass
+Architecture: iphoneos-arm64
+Version: 1.0.0-1+debug
+Installed-Size: 172
+Filename: debs/com.seko.searchsplit_1.0.0-1+debug_iphoneos-arm64.deb
+Size: 13252
+MD5sum: 46f91338db133399f421c2f8b7df216d
+SHA1: fe0901aa964e78c2c2ca47b347209e65d9399730
+SHA256: 5da4dc5e5877a1f208f3d5645c27639c61db5cdf871850186931f1daba830c57
+
+Package: dylv.liquidass
+Name: Liquid (Gl)ass
+Description: next level diarrhea
+Maintainer: dylv
+Author: dylv
+Section: Liquid Glass
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Replaces: dylv.blurless, com.ngkhoi.liquidass27
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 0.1.2t+r2
+Installed-Size: 11112
+Filename: debs/dylv.liquidass_0.1.2t+r2_iphoneos-arm64.deb
+Size: 4203218
+MD5sum: e46f7978606651e8cdb1c2fcb7f9ca98
+SHA1: 35470d733be5210fdb9db5d8c81fe31da5a38df9
+SHA256: b7dd746d34eaa72e4536bacea540d61c993b6bb36731adfdbd47ec3c3a5c4b96
+
+Package: iya.iapple.siri
+Name: LiquidSiri
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.yourcompany.liquidsiri
+Replaces: com.yourcompany.liquidsiri
+Description: Customize Siri with NewSiri edge lighting or the SiriAI glass interface.
+Maintainer: Thijs mussig
+Author: Thijs mussig, Banana
+Section: Liquid Glass
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Installed-Size: 2252
+Filename: debs/iya.iapple.siri_1.1.3_iphoneos-arm64e.deb
+Size: 988128
+MD5sum: 9238ed231bd6bf46745157e3ea32a0df
+SHA1: 367ede161327c5f12719061b3f39d0c3ad87bbcb
+SHA256: 08b944d4c768216748994fc3a0bf7625b5c93a36178bb192e9e80510860805cf
 
