@@ -40,23 +40,10 @@ Package managers such as Sileo and Zebra group packages using the `Section` valu
 To place a package in a separate group without modifying the `.deb` itself, add an override to `sections.conf`:
 
 ```text
-com.miron302.xenhtmlreborn: Legacy Tweaks
+com.miron302.example: Legacy Tweaks
 ```
 
-Currently applied overrides are used when the generated `Packages` index is rebuilt; `packages.json` picks them up automatically, so the landing page also shows the overridden section.
-
-For the current tweak:
-
-```bash
-cp '/home/miron/Projects/XenHTMLReborn(v0.3-beta1).deb' 'debs/com.miron302.xenhtmlreborn_0.3-native1-1+debug_iphoneos-arm64.deb'
-./update.sh
-```
-
-The resulting index contains:
-
-```text
-Section: Legacy Tweaks
-```
+Currently applied overrides are used when the generated `Packages` index is rebuilt; `packages.json` picks them up automatically, so the landing page also shows the overridden section. The first matching line wins. Currently every package is assigned to the `Liquid Glass` section; see `sections.conf`.
 
 ### Naming
 

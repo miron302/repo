@@ -2,9 +2,9 @@
   "repository": {
     "name": "Miron302's Repository",
     "url": "https://miron302.github.io/repo/",
-    "generatedAt": "2026-11-25T11:13:13Z",
+    "generatedAt": "2026-11-28T15:26:13Z",
     "packageCount": 5,
-    "packageFileCount": 8,
+    "packageFileCount": 10,
     "architectures": [
       "iphoneos-arm64"
     ]
@@ -13,23 +13,23 @@
     {
       "package": "com.miron302.blurify",
       "name": "Blurify",
-      "version": "1.0.0",
+      "version": "1.1.0-1+debug",
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Tweaks",
-      "description": "A tweak that lets you customise blur system-wide on iOS 16.",
-      "summary": "A tweak that lets you customise blur system-wide on iOS 16.",
+      "section": "Liquid Glass",
+      "description": "Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).",
+      "summary": "Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).",
       "author": "Miron302",
       "maintainer": "Miron302",
       "depends": "mobilesubstrate, preferenceloader, firmware (>= 16.0)",
       "homepage": null,
       "depiction": null,
       "icon": null,
-      "filename": "debs/com.miron302.blurify_1.0.0_iphoneos-arm64.deb",
-      "size": 13674,
-      "installedSize": 164,
-      "sha256": "873e8f618bae2c628ef9edcc054f32b1627585b2cfceada531e3efd4a5e2e820"
+      "filename": "debs/com.miron302.blurify_1.1.0-1+debug_iphoneos-arm64.deb",
+      "size": 29350,
+      "installedSize": 428,
+      "sha256": "6d719e1764bc94a9d7e8d7b9b3493e7d6ee333f7092279579f0057bfd9607327"
     },
     {
       "package": "com.miron302.dnfd",
@@ -38,7 +38,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Tweaks",
+      "section": "Liquid Glass",
       "description": "Do Not F***ing Disturb - Focus-aware incoming call handling.",
       "summary": "Do Not F***ing Disturb - Focus-aware incoming call handling.",
       "author": "miron302",
@@ -59,7 +59,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Tweaks",
+      "section": "Liquid Glass",
       "description": "Network discovery and authorized SSH password audit tool\nIP Finder scans IP hosts, inspects a single host, prints researched common\npasswords, and can test them against SSH on authorized devices. Includes a\nPerl CLI (/var/jb/usr/bin/ip-finder) and a simple GUI app.",
       "summary": "Network discovery and authorized SSH password audit tool",
       "author": "miron302",
@@ -80,7 +80,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Tweaks",
+      "section": "Liquid Glass",
       "description": "iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.",
       "summary": "iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.",
       "author": "miron302",
@@ -101,7 +101,7 @@
       "architectures": [
         "iphoneos-arm64"
       ],
-      "section": "Legacy Tweaks",
+      "section": "Liquid Glass",
       "description": "Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.",
       "summary": "Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.",
       "author": "miron302",

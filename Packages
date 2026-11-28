@@ -3,7 +3,23 @@ Name: Blurify
 Description: A tweak that lets you customise blur system-wide on iOS 16.
 Maintainer: Miron302
 Author: Miron302
-Section: Tweaks
+Section: Liquid Glass
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0.1-4+debug
+Installed-Size: 180
+Filename: debs/com.mion302.blurify_1.0.1-4+debug_iphoneos-arm64.deb
+Size: 19098
+MD5sum: 7575d2e294c9ab866045c1733a53960b
+SHA1: e9fac808452aac83696d53dc6880c153648019c8
+SHA256: 4b96ffd42a7ad99ae91c4468f7c78d0d3c39f23ac398d810937636bee5b53719
+
+Package: com.miron302.blurify
+Name: Blurify
+Description: A tweak that lets you customise blur system-wide on iOS 16.
+Maintainer: Miron302
+Author: Miron302
+Section: Liquid Glass
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -14,13 +30,29 @@ MD5sum: 86690a4e61250e9067c899f770e80fee
 SHA1: b4e43213cca04cc81725cac60a98e1c61309863d
 SHA256: 873e8f618bae2c628ef9edcc054f32b1627585b2cfceada531e3efd4a5e2e820
 
+Package: com.miron302.blurify
+Name: Blurify
+Description: Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).
+Maintainer: Miron302
+Author: Miron302
+Section: Liquid Glass
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.1.0-1+debug
+Installed-Size: 428
+Filename: debs/com.miron302.blurify_1.1.0-1+debug_iphoneos-arm64.deb
+Size: 29350
+MD5sum: 19bbf50ef3a14cbf1d660104e7976f49
+SHA1: b75afa3cac3abd18421df41c0bc488522d209cce
+SHA256: 6d719e1764bc94a9d7e8d7b9b3493e7d6ee333f7092279579f0057bfd9607327
+
 Package: com.miron302.dnfd
 Name: DNFD
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Description: Do Not F***ing Disturb - Focus-aware incoming call handling.
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 192
@@ -36,7 +68,7 @@ Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Depends: firmware (>= 15.0), perl, openssh, coreutils
 Description: Network discovery and authorized SSH password audit tool
  IP Finder scans IP hosts, inspects a single host, prints researched common
@@ -53,7 +85,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -69,7 +101,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -85,7 +117,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.2
@@ -101,7 +133,7 @@ Name: StandBy16
 Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
 Maintainer: miron302
 Author: miron302
-Section: Tweaks
+Section: Liquid Glass
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0.3
@@ -115,7 +147,7 @@ SHA256: 1bf844ea6a2bf486244d01a8e42d13e857e076d5de3db387b4486628e85714bf
 Package: com.miron302.xenhtmlreborn
 Name: Xen HTML Reborn (Native Engine)
 Description: Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.
-Section: Legacy Tweaks
+Section: Liquid Glass
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader, ellekit
 Priority: optional
 Author: miron302
