@@ -159,6 +159,22 @@ MD5sum: 426e9260fba096c195753ef3ca5a26e3
 SHA1: cae1b5b36c8e24682d277986e98105835cebd303
 SHA256: 1bf844ea6a2bf486244d01a8e42d13e857e076d5de3db387b4486628e85714bf
 
+Package: com.miron302.standby16
+Name: StandBy16
+Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
+Maintainer: miron302
+Author: miron302
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Installed-Size: 1036
+Filename: debs/com.miron302.standby16_1.0.4_iphoneos-arm64.deb
+Size: 171838
+MD5sum: f98c980b0ea8f139a9c49460f7b48a53
+SHA1: 644a44ccf61cb80b4d6c9485ad6bcb96f5390bcc
+SHA256: 32fd4a92e45b8f7db9761dd74689e7da2e6b0860e0fff2888098943c2ae7c1a2
+
 Package: com.miron302.xenhtmlreborn
 Name: Xen HTML Reborn (Native Engine)
 Description: Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.

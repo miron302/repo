@@ -2,9 +2,9 @@
   "repository": {
     "name": "Miron302's Repository",
     "url": "https://miron302.github.io/repo/",
-    "generatedAt": "2026-11-28T15:56:52Z",
+    "generatedAt": "2026-11-29T18:38:51Z",
     "packageCount": 12,
-    "packageFileCount": 17,
+    "packageFileCount": 18,
     "architectures": [
       "iphoneos-arm64",
       "iphoneos-arm64e"
@@ -224,7 +224,7 @@
     {
       "package": "com.miron302.standby16",
       "name": "StandBy16",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "architectures": [
         "iphoneos-arm64"
       ],
@@ -237,10 +237,10 @@
       "homepage": null,
       "depiction": null,
       "icon": null,
-      "filename": "debs/com.miron302.standby16_1.0.3_iphoneos-arm64.deb",
-      "size": 161824,
-      "installedSize": 1004,
-      "sha256": "1bf844ea6a2bf486244d01a8e42d13e857e076d5de3db387b4486628e85714bf"
+      "filename": "debs/com.miron302.standby16_1.0.4_iphoneos-arm64.deb",
+      "size": 171838,
+      "installedSize": 1036,
+      "sha256": "32fd4a92e45b8f7db9761dd74689e7da2e6b0860e0fff2888098943c2ae7c1a2"
     },
     {
       "package": "com.miron302.xenhtmlreborn",
