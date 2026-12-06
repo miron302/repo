@@ -2,9 +2,9 @@
   "repository": {
     "name": "Miron302's Repository",
     "url": "https://miron302.github.io/repo/",
-    "generatedAt": "2026-12-04T20:32:44Z",
-    "packageCount": 12,
-    "packageFileCount": 19,
+    "generatedAt": "2026-12-06T18:47:17Z",
+    "packageCount": 13,
+    "packageFileCount": 20,
     "architectures": [
       "iphoneos-arm64",
       "iphoneos-arm64e"
@@ -241,6 +241,27 @@
       "size": 178894,
       "installedSize": 1084,
       "sha256": "0046ca5599adb01daa2df5a62e790ae5032dc74154a4fb0aa212926522debd6e"
+    },
+    {
+      "package": "com.miron302.vizscreen",
+      "name": "VizScreen",
+      "version": "1.0.0-2+debug",
+      "architectures": [
+        "iphoneos-arm64"
+      ],
+      "section": "Tweaks",
+      "description": "cava-style 8-bit audio visualiser for the Home Screen and Lock Screen",
+      "summary": "cava-style 8-bit audio visualiser for the Home Screen and Lock Screen",
+      "author": "miron302",
+      "maintainer": "miron302",
+      "depends": "mobilesubstrate, preferenceloader, firmware (>= 16.0)",
+      "homepage": null,
+      "depiction": null,
+      "icon": null,
+      "filename": "debs/com.miron302.vizscreen_1.0.0-2+debug_iphoneos-arm64.deb",
+      "size": 49054,
+      "installedSize": 608,
+      "sha256": "eb4dbc3a59fa345c9e147a5332c08aab784e62bc2cc247fed3c6970035077c2d"
     },
     {
       "package": "com.miron302.xenhtmlreborn",

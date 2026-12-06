@@ -191,6 +191,22 @@ MD5sum: dc0ebcbdd016a7a23675c52e7824360a
 SHA1: b3c943c84d559bff449757271226680b4b86f066
 SHA256: 0046ca5599adb01daa2df5a62e790ae5032dc74154a4fb0aa212926522debd6e
 
+Package: com.miron302.vizscreen
+Name: VizScreen
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Description: cava-style 8-bit audio visualiser for the Home Screen and Lock Screen
+Maintainer: miron302
+Author: miron302
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0-2+debug
+Installed-Size: 608
+Filename: debs/com.miron302.vizscreen_1.0.0-2+debug_iphoneos-arm64.deb
+Size: 49054
+MD5sum: 745370ccb70bcdd204660f10adedc177
+SHA1: dc43cb03f7360a771e317836e64180cc87721bab
+SHA256: eb4dbc3a59fa345c9e147a5332c08aab784e62bc2cc247fed3c6970035077c2d
+
 Package: com.miron302.xenhtmlreborn
 Name: Xen HTML Reborn (Native Engine)
 Description: Lockscreen widgets rendered with a native JSON->UIKit engine instead of WebKit. iOS 16, rootless only. Homescreen module disabled.
