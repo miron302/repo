@@ -191,6 +191,38 @@ MD5sum: dc0ebcbdd016a7a23675c52e7824360a
 SHA1: b3c943c84d559bff449757271226680b4b86f066
 SHA256: 0046ca5599adb01daa2df5a62e790ae5032dc74154a4fb0aa212926522debd6e
 
+Package: com.miron302.standby16
+Name: StandBy16
+Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
+Maintainer: miron302
+Author: miron302
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.6.0-1+debug
+Installed-Size: 2336
+Filename: debs/com.miron302.standby16_1.6.0-1+debug_iphoneos-arm64.deb
+Size: 353278
+MD5sum: 6dc015ece61b860a3d389b4c81ead98f
+SHA1: 550b75ba67b292fbf804109c0bda5889e9a2d026
+SHA256: 836a8be47edc3fc4271ae94f58d6703738a5ba4a14fbdc807cfa4e4ee0d59a7e
+
+Package: com.miron302.standby16
+Name: StandBy16
+Description: iOS 17 StandBy for iOS 16. Charge it, lock it, turn it sideways.
+Maintainer: miron302
+Author: miron302
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.6.0-2+debug
+Installed-Size: 2336
+Filename: debs/com.miron302.standby16_1.6.0-2+debug_iphoneos-arm64.deb
+Size: 353272
+MD5sum: 2ffa7c27af8dc0230d2a6ab338d4cb98
+SHA1: 4ccf574205de47d00368372866fe350610980bfc
+SHA256: f4e3fc26617b87c3653230c292d5406b03043c5369375cc49141c3b22d8dc2ac
+
 Package: com.miron302.vizscreen
 Name: VizScreen
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)

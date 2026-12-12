@@ -2,9 +2,9 @@
   "repository": {
     "name": "Miron302's Repository",
     "url": "https://miron302.github.io/repo/",
-    "generatedAt": "2026-12-06T18:47:17Z",
+    "generatedAt": "2026-12-12T17:20:55Z",
     "packageCount": 13,
-    "packageFileCount": 20,
+    "packageFileCount": 22,
     "architectures": [
       "iphoneos-arm64",
       "iphoneos-arm64e"
@@ -224,7 +224,7 @@
     {
       "package": "com.miron302.standby16",
       "name": "StandBy16",
-      "version": "1.5.0",
+      "version": "1.6.0-2+debug",
       "architectures": [
         "iphoneos-arm64"
       ],
@@ -237,10 +237,10 @@
       "homepage": null,
       "depiction": null,
       "icon": null,
-      "filename": "debs/com.miron302.standby16_1.5.0_iphoneos-arm64.deb",
-      "size": 178894,
-      "installedSize": 1084,
-      "sha256": "0046ca5599adb01daa2df5a62e790ae5032dc74154a4fb0aa212926522debd6e"
+      "filename": "debs/com.miron302.standby16_1.6.0-2+debug_iphoneos-arm64.deb",
+      "size": 353272,
+      "installedSize": 2336,
+      "sha256": "f4e3fc26617b87c3653230c292d5406b03043c5369375cc49141c3b22d8dc2ac"
     },
     {
       "package": "com.miron302.vizscreen",
