@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 all iphoneos-arm64e
 Components: main
 Description: iOS jailbreak tweaks by Miron302
-Date: Mon, 14 Dec 2026 23:20:26 +0000
+Date: Thu, 17 Dec 2026 17:51:05 +0000
 MD5Sum:
- 9e3403e5039b8849caf924e3fafee7b6 13181 Packages
- 47ead5f05d7009dac455fa9c3d08884d 4158 Packages.gz
+ 56b43efa63406d49b6f709e7e06145f3 13727 Packages
+ 92f39d5c6d6108710e16df76ea28555d 4271 Packages.gz
 SHA1:
- 87ed6345287c2689143b2a7389bf887cd9934f93 13181 Packages
- 2103d00e0c69366847e3abd92dc52c4646de66d5 4158 Packages.gz
+ 12bc73e49cbca4efc59f571ccc57a5bdf0ed1f7e 13727 Packages
+ 32b6931580d56351690d362acd5f084367832108 4271 Packages.gz
 SHA256:
- 8bacab50c5d8c9fb6a12f9e4b524e0cadcc28f5bb506ca29374b69f407e0f3bd 13181 Packages
- b366224963c4db21b8627c51f34bc49a6c9977251e32e6b9d6dd281e8ba91f86 4158 Packages.gz
+ 0f8d1be47e1f2a0c74f76b177965090bd205a8e4f28133b4d1b1c595c0111dc8 13727 Packages
+ b06f6fa438bb8d89cdd7497c46c64237f118b18253f78f7139192a5442b3ee75 4271 Packages.gz
